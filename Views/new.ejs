@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Post</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-card">
+        <h2>Create a new post</h2>
+        <p>Craft something fresh and share it with your audience.</p>
+        <form method="post" action="/posts">
+          <input class="input" type="text" name="username" placeholder="Username" required />
+          <input class="input" type="text" name="content" placeholder="Write your post" required />
+          <input class="input" type="text" name="image" placeholder="Image URL" />
+          <div class="toolbar">
+            <button class="btn primary" type="submit">Publish</button>
+            <a class="btn secondary" href="/posts">Back Home</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

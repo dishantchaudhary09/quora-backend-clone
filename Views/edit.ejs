@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-card">
+        <h2>Edit your post</h2>
+        <p>Refine your message and keep your story sharp.</p>
+        <div class="meta">@<%=post.username%></div>
+        <form method="post" action="/posts/<%=post.id%>?_method=PATCH">
+          <textarea name="content"><%=post.content%></textarea>
+          <div class="toolbar">
+            <button class="btn primary" type="submit">Update</button>
+            <a class="btn secondary" href="/posts">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

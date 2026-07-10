@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posts Feed</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <section class="hero">
+        <div>
+          <h1>Modern Posts</h1>
+          <p>Share your ideas with a polished, immersive feed.</p>
+        </div>
+        <div class="toolbar">
+          <a class="btn primary" href="/posts/new">Create New</a>
+        </div>
+      </section>
+
+      <div class="post-grid">
+        <% posts.forEach(post => { %>
+          <article class="post-card">
+            <div class="meta">@<%= post.username %></div>
+            <img class="post-image" src="<%= post.image %>" alt="Post Image" />
+            <h3><%= post.content %></h3>
+            <div class="post-actions">
+              <a href="/posts/<%=post.id%>">View</a>
+              <a href="/posts/<%=post.id%>/edit">Edit</a>
+              <form method="post" action="/posts/<%=post.id%>?_method=DELETE">
+                <button type="submit">Delete</button>
+              </form>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </div>
+  </body>
+</html>
+
+
