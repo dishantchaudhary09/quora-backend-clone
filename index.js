@@ -13,36 +13,96 @@ app.set("views", path.join(__dirname, "views"));
 app.use(express.static(path.join(__dirname, "public")));
 
 let posts = [
-  {
-    id: uuid(),
-    username: "dishant",
-    content: "Learning backend development.",
-    image: "https://picsum.photos/id/1011/300/200",
-  },
-  {
-    id: uuid(),
-    username: "rahul",
-    content: "Express.js is awesome!",
-    image: "https://picsum.photos/id/1025/300/200",
-  },
-  {
-    id: uuid(),
-    username: "priya",
-    content: "Working on my first API.",
-    image: "https://picsum.photos/id/1035/300/200",
-  },
-  {
-    id: uuid(),
-    username: "aman",
-    content: "JavaScript makes web development fun.",
-    image: "https://picsum.photos/id/1043/300/200",
-  },
-  {
-    id: uuid(),
-    username: "neha",
-    content: "Practicing CRUD operations.",
-    image: "https://picsum.photos/id/1062/300/200",
-  },
+ {
+  id: uuid(),
+  username: "rahul",
+  content: "Just completed my first Express.js project!",
+  image: "https://picsum.photos/id/1015/300/200",
+},
+{
+  id: uuid(),
+  username: "priya",
+  content: "Learning React hooks every day.",
+  image: "https://picsum.photos/id/1016/300/200",
+},
+{
+  id: uuid(),
+  username: "aman",
+  content: "MongoDB is easier than I expected.",
+  image: "https://picsum.photos/id/1018/300/200",
+},
+{
+  id: uuid(),
+  username: "neha",
+  content: "Created my portfolio website today.",
+  image: "https://picsum.photos/id/1020/300/200",
+},
+{
+  id: uuid(),
+  username: "rohit",
+  content: "Debugging code feels satisfying.",
+  image: "https://picsum.photos/id/1024/300/200",
+},
+{
+  id: uuid(),
+  username: "simran",
+  content: "Node.js and Express make backend fun.",
+  image: "https://picsum.photos/id/1025/300/200",
+},
+{
+  id: uuid(),
+  username: "arjun",
+  content: "Started learning authentication with JWT.",
+  image: "https://picsum.photos/id/1027/300/200",
+},
+{
+  id: uuid(),
+  username: "kavya",
+  content: "Frontend and backend together make full stack.",
+  image: "https://picsum.photos/id/1031/300/200",
+},
+{
+  id: uuid(),
+  username: "vikas",
+  content: "Practicing JavaScript array methods today.",
+  image: "https://picsum.photos/id/1033/300/200",
+},
+{
+  id: uuid(),
+  username: "pooja",
+  content: "EJS templates are so useful!",
+  image: "https://picsum.photos/id/1035/300/200",
+},
+{
+  id: uuid(),
+  username: "nikhil",
+  content: "GitHub makes project management simple.",
+  image: "https://picsum.photos/id/1036/300/200",
+},
+{
+  id: uuid(),
+  username: "meera",
+  content: "Successfully deployed my Node app.",
+  image: "https://picsum.photos/id/1037/300/200",
+},
+{
+  id: uuid(),
+  username: "aditya",
+  content: "Learning REST APIs step by step.",
+  image: "https://picsum.photos/id/1040/300/200",
+},
+{
+  id: uuid(),
+  username: "sneha",
+  content: "Today's goal: build a CRUD application.",
+  image: "https://picsum.photos/id/1041/300/200",
+},
+{
+  id: uuid(),
+  username: "karan",
+  content: "Consistency is the key to becoming a developer.",
+  image: "https://picsum.photos/id/1043/300/200",
+},
 ];
 
 app.get("/posts", (req, res) => {
@@ -93,6 +153,8 @@ app.delete("/posts/:id", (req, res) => {
   posts = posts.filter((u) => u.id !== id);
   res.redirect("/posts");
 })
-app.listen(3000, () => {
-  console.log("Server is running on port 3000....");
+
+const PORT = 3000;
+app.listen(PORT, () => {
+  console.log(`PORT is running at ${PORT}`);
 });
